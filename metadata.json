@@ -1,0 +1,6 @@
+{
+  "name": "GOP GOP AI",
+  "description": "Your Smart AI Assistant — AI chat, writing, coding, study helper, translator, voice assistant, image studio, and video studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
